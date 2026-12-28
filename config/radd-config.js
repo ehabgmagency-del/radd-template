@@ -14,7 +14,7 @@ window.RADD_CONFIG = {
     latin: "RADD.AI",
     domain: "ehab.shop",          /* الدومين الرسمي */
     email: "",                    /* PLACEHOLDER: حط إيميل الدعم بعد ما تعمل بريد على الدومين */
-    whatsapp: "201000000000",     /* PLACEHOLDER: رقم الواتساب الحقيقي بصيغة دولية بدون + */
+    whatsapp: "201022679250",     /* رقم واتساب النشاط بصيغة دولية بدون + */
     portal: "",                   /* اختياري: رابط بوابة العملاء */
   },
 
@@ -31,12 +31,18 @@ window.RADD_CONFIG = {
     pro:     { EGP: 1899, USD: 79, SAR: 349, AED: 349, EUR: 79 },
   },
 
-  /* روابط الدفع والقانون */
+  /* الدفع: تحويل محلي ثم تأكيد + كارت دولي عبر Gumroad */
+  payments: {
+    vodafone: "",                 /* PLACEHOLDER: رقم محفظة فودافون كاش */
+    instapay: "",                 /* PLACEHOLDER: رقم/عنوان إنستاباي */
+    cryptoSoon: true,             /* كريبتو: مش متاح على المنتج ده دلوقتي — بيظهر «قريبًا» */
+  },
+
+  /* الروابط */
   links: {
-    stripe: "",                   /* PLACEHOLDER: رابط Stripe Payment Link */
-    paypal: "",                   /* PLACEHOLDER: رابط PayPal */
-    privacy: "",                  /* PLACEHOLDER: رابط سياسة الخصوصية */
-    terms: "",                    /* PLACEHOLDER: رابط الشروط */
+    gumroad: "",                  /* PLACEHOLDER: رابط منتج Gumroad للدفع بالكارت الدولي */
+    privacy: "",                  /* اختياري: لو عندك صفحة سياسة منشورة، حط رابطها */
+    terms: "",                    /* اختياري: لو عندك صفحة شروط منشورة، حط رابطها */
     guideAr: "docs/GUIDE-AR.md",
     guideEn: "docs/GUIDE-EN.md",
   },
