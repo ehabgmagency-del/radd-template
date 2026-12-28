@@ -33,8 +33,8 @@ window.RADD_CONFIG = {
 
   /* الدفع: تحويل محلي ثم تأكيد + كارت دولي عبر Gumroad */
   payments: {
-    vodafone: "",                 /* PLACEHOLDER: رقم محفظة فودافون كاش */
-    instapay: "",                 /* PLACEHOLDER: رقم/عنوان إنستاباي */
+    vodafone: "01022679250",      /* محفظة فودافون كاش */
+    instapay: "ehabgmagency@instapay", /* عنوان إنستاباي */
     cryptoSoon: true,             /* كريبتو: مش متاح على المنتج ده دلوقتي — بيظهر «قريبًا» */
   },
 
